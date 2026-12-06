@@ -1,0 +1,65 @@
+
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    /* Brand colors */
+    --color-ink: #171717;
+    --color-paper: #F4F0E9;
+    --color-coral: #E98A69;
+    --color-muted: #77736E;
+    --color-line: #DCD6CC;
+    --color-white: #FFFFFF;
+
+    /* Typography */
+    --font-display: 'Space Grotesk', Arial, sans-serif;
+    --font-body: 'DM Sans', Arial, sans-serif;
+    --font-mono: 'DM Mono', monospace;
+}
+
+:root {
+    font-family: var(--font-body);
+    color: #F4F0E9;
+    background: #171717;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: #171717;
+    color: #F4F0E9;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', Arial, sans-serif;
+    letter-spacing: -0.04em;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    background: #E98A69;
+    color: #171717;
+}
+
+/* Consistent centered content width */
+.site-container {
+    width: min(100% - 3rem, 1120px);
+    margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+    .site-container {
+        width: min(100% - 2rem, 1120px);
+    }
+}
