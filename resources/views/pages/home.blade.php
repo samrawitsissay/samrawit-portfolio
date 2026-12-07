@@ -171,12 +171,12 @@
         {{-- Section heading --}}
         <div>
             <p class="font-mono text-xs uppercase tracking-[0.25em] text-coral">
-                01 / About Me
+                01 / 
             </p>
 
             <h2 class="mt-6 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-                A foundation in engineering.
-                <span class="text-coral">A mindset for innovation.</span>
+                About Me
+                
             </h2>
 
             <div class="mt-8 h-px w-16 bg-coral"></div>

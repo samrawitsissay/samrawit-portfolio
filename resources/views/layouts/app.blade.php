@@ -66,14 +66,15 @@
         Home
     </a>
 
-    <a href="{{ route('home') }}#work"
-       class="rounded-full px-4 py-2 transition duration-300 hover:bg-white/10 hover:text-coral">
-        Work
-    </a>
+   
 
     <a href="{{ route('home') }}#about"
        class="rounded-full px-4 py-2 transition duration-300 hover:bg-white/10 hover:text-coral">
         About
+    </a>
+     <a href="{{ route('home') }}#work"
+       class="rounded-full px-4 py-2 transition duration-300 hover:bg-white/10 hover:text-coral">
+        Work
     </a>
 <a href="{{ route('home') }}#expertise"
    class="rounded-full px-4 py-2 transition duration-300 hover:bg-white/10 hover:text-coral">
@@ -131,14 +132,15 @@
             Home
         </a>
 
-        <a @click="menuOpen = false" href="{{ route('home') }}#work"
-           class="rounded-xl px-4 py-3 transition hover:bg-white/10 hover:text-coral">
-            Work
-        </a>
 
         <a @click="menuOpen = false" href="{{ route('home') }}#about"
            class="rounded-xl px-4 py-3 transition hover:bg-white/10 hover:text-coral">
             About
+        </a>
+        
+        <a @click="menuOpen = false" href="{{ route('home') }}#work"
+           class="rounded-xl px-4 py-3 transition hover:bg-white/10 hover:text-coral">
+            Work
         </a>
 <a @click="menuOpen = false" href="{{ route('home') }}#expertise"
    class="rounded-xl px-4 py-3 transition hover:bg-white/10 hover:text-coral">
